@@ -129,3 +129,9 @@ Previews the production build locally.
 **Areej Fatima**
 
 GitHub: https://github.com/Areej39
+
+---
+
+## Live Demo
+
+https://redux-crud-areej39.netlify.app/
